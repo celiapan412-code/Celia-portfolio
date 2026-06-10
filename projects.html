@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Celia Pan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <nav class="site-nav">
+    <h2><a href="index.html" class="site-logo">Celia Pan</a></h2>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">Contact ▾</button>
+          <ul class="nav-dropdown-menu contact-menu" role="menu">
+            <li>
+              <a class="contact-menu-link" href="mailto:wenjing.pan@duke.edu">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5L4 8V6l8 5 8-5v2z"/></svg>
+                <span>Email</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-menu-link" href="https://www.linkedin.com/in/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.29 2.38 4.29 5.48v6.26zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-menu-link" href="tel:+19842459065">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z"/></svg>
+                <span>Phone</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="page-header">
+      <h1>Projects</h1>
+      <p>
+        Hands-on engineering work. Use filters by topic (not by degree level).
+        Education programs are on the <a href="index.html#experience">home page</a>
+        and <a href="about.html#education">About</a>.
+      </p>
+    </section>
+
+    <div class="filter-bar" role="toolbar" aria-label="Filter projects">
+      <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-filter="robotics" aria-pressed="false">Robotics</button>
+      <button type="button" class="filter-btn" data-filter="medical" aria-pressed="false">Medical</button>
+      <button type="button" class="filter-btn" data-filter="simulation" aria-pressed="false">Simulation</button>
+      <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Design</button>
+      <button type="button" class="filter-btn" data-filter="embedded" aria-pressed="false">Embedded</button>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card" data-categories="robotics medical">
+        <p class="card-meta">Medical robotics · Duke</p>
+        <h2>Medical Device Prototyping</h2>
+        <p>Multi-clip reloadable depot; da Vinci simulation testing.</p>
+        <div class="tags"><span>Medical</span><span>Mechanical Design</span></div>
+        <a class="button" href="projects/medical-device.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="robotics">
+        <p class="card-meta">ROS 2 · Duke</p>
+        <h2>RoboBarista</h2>
+        <p>YOLO gestures, ROS 2, Kinova Gen3 Lite manipulation.</p>
+        <div class="tags"><span>ROS 2</span><span>Vision</span></div>
+        <a class="button" href="projects/robo-barista.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="robotics">
+        <p class="card-meta">Mobile robot · Thesis</p>
+        <h2>Outdoor Inspection Mobile Robot</h2>
+        <p>ROS, LiDAR SLAM, path planning, YOLO detection.</p>
+        <div class="tags"><span>SLAM</span><span>YOLO</span></div>
+        <a class="button" href="projects/mobile-robot.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="robotics">
+        <p class="card-meta">MuJoCo · Duke</p>
+        <h2>Learning-Based Force Control for Pushing</h2>
+        <p>UR5e contact-rich pushing with supervised / RL models.</p>
+        <div class="tags"><span>MuJoCo</span><span>UR5e</span></div>
+        <a class="button" href="projects/force-control.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="robotics embedded">
+        <p class="card-meta">STM32</p>
+        <h2>Autonomous Obstacle-Avoiding Robot Car</h2>
+        <p>Infrared sensing, motor control, embedded processing.</p>
+        <div class="tags"><span>STM32</span><span>Embedded</span></div>
+        <a class="button" href="projects/stm32-car.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="simulation">
+        <p class="card-meta">LS-DYNA · Minor course</p>
+        <h2>Impact Resistance of Aircraft Stressed Skin</h2>
+        <p>Impact simulation with varying projectile and angle.</p>
+        <div class="tags"><span>LS-DYNA</span><span>Impact</span></div>
+        <a class="button" href="projects/ls-dyna-impact.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="simulation">
+        <p class="card-meta">Abaqus · Minor course</p>
+        <h2>Honeycomb Sandwich Structure FEA</h2>
+        <p>Compressive honeycomb modeling and stress results.</p>
+        <div class="tags"><span>Abaqus</span><span>FEA</span></div>
+        <a class="button" href="projects/honeycomb-abaqus.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="simulation">
+        <p class="card-meta">ProCAST · Competition</p>
+        <h2>Headstock Casting Process Design</h2>
+        <p>Pouring, solidification, and shrinkage simulation.</p>
+        <div class="tags"><span>ProCAST</span><span>Casting</span></div>
+        <a class="button" href="projects/procast-headstock.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="design">
+        <p class="card-meta">Mechanism · Course</p>
+        <h2>Bionic Design of Butterfly</h2>
+        <p>Crank-rocker &amp; four-bar wings; MATLAB + ADAMS.</p>
+        <div class="tags"><span>ADAMS</span><span>Mechanism</span></div>
+        <a class="button" href="projects/butterfly-bionics.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="design">
+        <p class="card-meta">Innovative design</p>
+        <h2>Innovative Course Design Portfolio</h2>
+        <p>Tree-wrapping machine, VUP digital twin, wheelchair-bed.</p>
+        <div class="tags"><span>Digital Twin</span><span>Design</span></div>
+        <a class="button" href="projects/innovative-designs.html">View Project</a>
+      </article>
+
+      <article class="project-card" data-categories="design">
+        <p class="card-meta">CAD / Manufacturing</p>
+        <h2>Two-Stage Reducer</h2>
+        <p>SolidWorks, NX, casting, assembly, CNC practice.</p>
+        <div class="tags"><span>CNC</span><span>SolidWorks</span></div>
+        <a class="button" href="projects/two-stage-reducer.html">View Project</a>
+      </article>
+
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

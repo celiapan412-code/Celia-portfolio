@@ -1,0 +1,133 @@
+<!--
+文件: index.html
+作用: Home — intro + Education Experience accordion (click title row to expand/collapse)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Celia Pan | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <nav class="site-nav">
+    <h2><a href="index.html" class="site-logo">Celia Pan</a></h2>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">Contact ▾</button>
+          <ul class="nav-dropdown-menu contact-menu" role="menu">
+            <li>
+              <a class="contact-menu-link" href="mailto:wenjing.pan@duke.edu">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5L4 8V6l8 5 8-5v2z"/></svg>
+                <span>Email</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-menu-link" href="https://www.linkedin.com/in/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.29 2.38 4.29 5.48v6.26zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-menu-link" href="tel:+19842459065">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z"/></svg>
+                <span>Phone</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <h1>Hi, I'm Celia Pan</h1>
+      <h3>
+        Master of Science in Mechanical Engineering at
+        <strong>Duke University</strong> (Aug 2025 – present), focusing on
+        robotics, mechatronics, and medical device engineering.
+        B.E. in Mechanical Engineering at BJUT, with a minor in Intelligent
+        Aerospace Structure Design and Control.
+      </h3>
+      <p>
+        Browse my <a href="projects.html">engineering projects</a> or
+        <a href="#experience">education experience</a> below.
+        Activities and interests are on <a href="about.html">About</a>.
+      </p>
+    </section>
+
+    <section class="experience-section" id="experience">
+
+      <details class="edu-accordion" open>
+        <summary class="edu-accordion-summary">
+          <span>Education Experience</span>
+          <span class="edu-accordion-chevron" aria-hidden="true">▼</span>
+        </summary>
+
+        <div class="edu-accordion-body">
+
+          <div class="edu-school-bar edu-school-bar--duke">
+            <h3>Duke University</h3>
+            <p>
+              M.S. Mechanical Engineering · Durham, NC · Aug 2025 – present<br />
+              Coursework: Robot Learning, Data Science &amp; ML, Robotics &amp; Medical Robots
+            </p>
+          </div>
+
+          <div class="edu-school-bar edu-school-bar--bjut">
+            <h3>Beijing University of Technology (BJUT)</h3>
+            <p>
+              B.E. Mechanical Engineering · GPA 3.67/4.0 · Sep 2021 – Jun 2025<br />
+              Minor: Intelligent Aerospace Structure Design and Control
+            </p>
+          </div>
+
+          <p class="edu-cards-label">Undergraduate programs &amp; training</p>
+          <div class="edu-cards-row">
+
+            <article class="edu-mini-card">
+              <p class="card-meta">BJUT · Minor</p>
+              <h4>Intelligent Aerospace Structure Design and Control</h4>
+              <p>Structural mechanics, smart materials, digital twin &amp; simulation coursework.</p>
+              <a class="card-link" href="learning/minor-program.html">Learn more →</a>
+            </article>
+
+            <article class="edu-mini-card">
+              <p class="card-meta">Cambridge · Jan–Mar 2023</p>
+              <h4>Cambridge Online Research Training Programme in Artificial Intelligence</h4>
+              <p>Research proposal on machining adjustment feedback for industrial robots (grade A).</p>
+              <a class="card-link" href="learning/cambridge-programme.html">Learn more →</a>
+            </article>
+
+            <article class="edu-mini-card">
+              <p class="card-meta">MEICC · May–Sep 2023</p>
+              <h4>Intelligent Manufacturing Skills Training</h4>
+              <p>Intelligent manufacturing competition training; regional third prize (undergraduate group).</p>
+              <a class="card-link" href="learning/meicc-training.html">Learn more →</a>
+            </article>
+
+          </div>
+
+          <a class="edu-more-link" href="about.html#education">Full education &amp; activities on About →</a>
+
+        </div>
+      </details>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

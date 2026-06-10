@@ -1,0 +1,818 @@
+/* =========================
+   Global 全局设置
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #111827;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+/* =========================
+   Navigation
+   ========================= */
+
+nav.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  border-bottom: 1px solid #e5e7eb;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+nav.site-nav h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.site-logo {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-links > a {
+  text-decoration: none;
+  color: #374151;
+  font-size: 15px;
+}
+
+.nav-links > a:hover {
+  color: #1e3a8a;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown-btn {
+  border: none;
+  background: none;
+  font-size: 15px;
+  color: #374151;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+}
+
+.nav-dropdown-btn:hover,
+.nav-dropdown:focus-within .nav-dropdown-btn {
+  color: #1e3a8a;
+}
+
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin: 8px 0 0;
+  padding: 8px 0;
+  min-width: 200px;
+  list-style: none;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+}
+
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
+  display: block;
+}
+
+.nav-dropdown-menu a {
+  display: block;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: #374151;
+  font-size: 14px;
+}
+
+.nav-dropdown-menu a:hover {
+  background: #f3f4f6;
+  color: #1e3a8a;
+}
+
+.contact-menu-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.contact-menu-link svg {
+  width: 20px;
+  height: 20px;
+  fill: #1e3a8a;
+  flex-shrink: 0;
+}
+
+.contact-menu-link:hover {
+  background: #f3f4f6;
+  color: #1e3a8a;
+}
+
+
+/* =========================
+   Main 主体内容
+   ========================= */
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 72px 32px;
+}
+
+
+/* =========================
+   Home Hero 首页介绍
+   ========================= */
+
+.hero {
+  max-width: 850px;
+}
+
+.hero h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  margin: 0 0 24px;
+}
+
+.hero h3 {
+  font-size: 26px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #374151;
+  margin: 0 0 24px;
+}
+
+.hero p {
+  font-size: 19px;
+  line-height: 1.7;
+  color: #6b7280;
+}
+
+.hero a {
+  color: #1e3a8a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================
+   Education accordion (home)
+   ========================= */
+
+.experience-section {
+  margin-top: 64px;
+  max-width: 900px;
+}
+
+.edu-accordion {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.edu-accordion-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e3a8a;
+  background: #f9fafb;
+}
+
+.edu-accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+.edu-accordion-chevron {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: #1e3a8a;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.edu-accordion[open] .edu-accordion-chevron {
+  transform: rotate(180deg);
+}
+
+.edu-accordion-body {
+  padding: 20px 24px 28px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.edu-school-bar {
+  padding: 16px 20px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.edu-school-bar h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #111827;
+}
+
+.edu-school-bar p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+.edu-school-bar--duke {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.edu-school-bar--bjut {
+  background: #f9fafb;
+}
+
+.edu-cards-label {
+  margin: 20px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+}
+
+.edu-cards-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.edu-mini-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  min-height: 160px;
+}
+
+.edu-mini-card h4 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #111827;
+}
+
+.edu-mini-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #6b7280;
+  flex-grow: 1;
+}
+
+.edu-mini-card .card-meta {
+  margin: 0 0 8px;
+  font-size: 12px;
+}
+
+.edu-more-link {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: 600;
+  color: #1e3a8a;
+  text-decoration: none;
+}
+
+.edu-more-link:hover {
+  text-decoration: underline;
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e3a8a;
+  text-decoration: none;
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================
+   Page Header 页面大标题区
+   ========================= */
+
+.page-header {
+  margin-bottom: 56px;
+}
+
+.page-header h1 {
+  font-size: 56px;
+  line-height: 1.1;
+  margin: 0 0 18px;
+}
+
+.page-header p {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #6b7280;
+  max-width: 720px;
+}
+
+
+/* =========================
+   Section Block 页面内大分区
+   （例如：学习经历、项目经历-机器人）
+   ========================= */
+
+.section-block {
+  margin-bottom: 88px;
+}
+
+.section-block > h2 {
+  font-size: 40px;
+  margin: 0 0 12px;
+  line-height: 1.15;
+}
+
+.section-desc {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #6b7280;
+  max-width: 720px;
+  margin: 0 0 36px;
+}
+
+/* 机械下的子标题：仿真 / 设计 */
+.subsection-title {
+  font-size: 26px;
+  margin: 48px 0 8px;
+  color: #111827;
+}
+
+.subsection-desc {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0 0 28px;
+  max-width: 680px;
+}
+
+
+/* =========================
+   Projects Grid 卡片网格
+   ========================= */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.project-card,
+.experience-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 28px;
+  background: #ffffff;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover,
+.experience-card:hover {
+  border-color: #1e3a8a;
+  transform: translateY(-4px);
+}
+
+.project-card h2,
+.experience-card h2 {
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+
+.project-card h3,
+.experience-card h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.project-card p,
+.experience-card p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4b5563;
+  margin: 0;
+}
+
+.card-meta {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 12px;
+}
+
+
+/* =========================
+   Tags 技术标签
+   ========================= */
+
+.tags {
+  margin-top: 22px;
+}
+
+.tags span {
+  display: inline-block;
+  background: #eff6ff;
+  color: #1e3a8a;
+  padding: 8px 14px;
+  border-radius: 999px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+
+/* =========================
+   Button 按钮
+   ========================= */
+
+a.button,
+.button {
+  display: inline-block;
+  margin-top: 24px;
+  text-decoration: none;
+  color: #ffffff !important;
+  background: #111827;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+a.button:hover,
+.button:hover {
+  background: #1e3a8a;
+  color: #ffffff !important;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.filter-btn {
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.filter-btn:hover {
+  border-color: #1e3a8a;
+  color: #1e3a8a;
+}
+
+.filter-btn.is-active {
+  background: #1e3a8a;
+  border-color: #1e3a8a;
+  color: #ffffff;
+}
+
+.project-card.is-hidden {
+  display: none;
+}
+
+.button-secondary {
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #d1d5db;
+}
+
+.button-secondary:hover {
+  border-color: #1e3a8a;
+  color: #1e3a8a;
+  background: #ffffff;
+}
+
+
+/* =========================
+   Project Detail Page 项目详情页
+   ========================= */
+
+.project-page {
+  max-width: 960px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 40px;
+  color: #1e3a8a;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.project-hero {
+  margin-bottom: 56px;
+}
+
+.project-category {
+  font-size: 15px;
+  color: #6b7280;
+  margin: 0 0 16px;
+  letter-spacing: 0.02em;
+}
+
+.project-hero h1 {
+  font-size: 56px;
+  line-height: 1.05;
+  margin: 0 0 24px;
+}
+
+.subtitle {
+  font-size: 22px;
+  line-height: 1.6;
+  color: #4b5563;
+  max-width: 760px;
+  margin: 0;
+}
+
+.project-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 64px;
+  padding: 28px;
+  background: #f9fafb;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.project-summary h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+}
+
+.project-summary p {
+  margin: 0;
+  font-size: 17px;
+  color: #111827;
+}
+
+.project-section {
+  margin-bottom: 56px;
+}
+
+.project-section h2 {
+  font-size: 32px;
+  margin: 0 0 20px;
+}
+
+.project-section p,
+.project-section li {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #374151;
+}
+
+.project-section ul,
+.project-section ol {
+  padding-left: 24px;
+}
+
+.project-section li {
+  margin-bottom: 12px;
+}
+
+
+/* =========================
+   Media Row 图文左右交替
+   （仿真、机构设计类详情页用）
+   ========================= */
+
+.media-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.media-row.reverse {
+  direction: rtl;
+}
+
+.media-row.reverse > * {
+  direction: ltr;
+}
+
+.media-row figure {
+  margin: 0;
+}
+
+.media-row .text h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.media-row .text p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.75;
+  color: #4b5563;
+}
+
+.image-placeholder {
+  min-height: 220px;
+  border-radius: 16px;
+  border: 2px dashed #d1d5db;
+  background: #f9fafb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  color: #9ca3af;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.project-media img {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+
+/* =========================
+   Learning Page 学习经历短页
+   ========================= */
+
+.learning-page .project-hero h1 {
+  font-size: 48px;
+}
+
+.highlight-list {
+  padding-left: 24px;
+}
+
+.highlight-list li {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #374151;
+  margin-bottom: 10px;
+}
+
+.related-projects {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.related-projects h2 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.related-projects a {
+  color: #1e3a8a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.related-projects a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================
+   Mobile 手机适配
+   ========================= */
+
+@media (max-width: 700px) {
+  nav.site-nav {
+    padding: 20px 24px;
+    align-items: flex-start;
+  }
+
+  .nav-right {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .edu-cards-row {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 56px 24px;
+  }
+
+  .hero h1,
+  .page-header h1 {
+    font-size: 44px;
+  }
+
+  .project-hero h1 {
+    font-size: 40px;
+  }
+
+  .hero h3,
+  .subtitle {
+    font-size: 21px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .media-row,
+  .media-row.reverse {
+    grid-template-columns: 1fr;
+    direction: ltr;
+  }
+
+  .section-block > h2 {
+    font-size: 32px;
+  }
+}

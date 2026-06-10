@@ -1,0 +1,113 @@
+<!--
+文件: projects/robo-barista.html
+模板: 系统/机器人类（Template A）
+结构: hero + summary + 文字章节 + 可选 media-row 左右图
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoboBarista | Celia Pan</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <nav>
+    <h2><a href="../index.html" style="text-decoration:none;color:inherit;">Celia Pan</a></h2>
+    <div>
+      <a href="../index.html">Home</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main class="project-page">
+
+    <a class="back-link" href="../projects.html#robotics">&larr; Back to Robotics Projects</a>
+
+    <section class="project-hero">
+      <p class="project-category">Duke · Robotics · Computer Vision · HRI</p>
+      <h1>RoboBarista</h1>
+      <p class="subtitle">
+        Service robotics project: gesture-based visual commands with YOLO models,
+        ROS 2 integration, and Kinova Gen3 Lite manipulation for a robotic barista demo.
+      </p>
+      <div class="tags">
+        <span>ROS 2</span>
+        <span>YOLO</span>
+        <span>Python</span>
+        <span>Kinova Gen3 Lite</span>
+      </div>
+    </section>
+
+    <!-- project-summary：三列元信息，招聘方快速扫一眼 -->
+    <section class="project-summary">
+      <div>
+        <h3>Type</h3>
+        <p>Group Project (Duke)</p>
+      </div>
+      <div>
+        <h3>My Role</h3>
+        <p>Vision &amp; integration; gesture dataset &amp; YOLOv5 training</p>
+      </div>
+      <div>
+        <h3>Focus</h3>
+        <p>Perception, ROS 2, arm-camera grasping tests</p>
+      </div>
+    </section>
+
+    <!-- media-row：左图右文；图先用 placeholder，以后换成 <img src="images/xxx.jpg"> -->
+    <section class="project-section">
+      <h2>Overview</h2>
+      <div class="media-row">
+        <figure>
+          <div class="image-placeholder">System / team demo photo — to be added</div>
+        </figure>
+        <div class="text">
+          <h3>Problem</h3>
+          <p>
+            Explore intuitive human-robot interaction for a drink-serving task
+            without relying on a keyboard or touch UI.
+          </p>
+        </div>
+      </div>
+      <p>
+        Trained YOLOv5 models on digit and hand gesture datasets for visual command
+        recognition (with a teammate on dataset quality). Integrated vision outputs
+        with motion control using ROS 2 and tested the Kinova Gen3 arm with a camera
+        for cup grasping and task-oriented motions.
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h2>System Workflow</h2>
+      <ol>
+        <li>Camera captures user hand gesture or digit command.</li>
+        <li>YOLO model classifies the command.</li>
+        <li>Vision node publishes command state over ROS 2.</li>
+        <li>Manipulation stack executes grasp / pour-related behaviors on Kinova.</li>
+      </ol>
+    </section>
+
+    <section class="project-section">
+      <h2>Results</h2>
+      <div class="media-row reverse">
+        <figure>
+          <div class="image-placeholder">Demo video still or pipeline diagram — to be added</div>
+        </figure>
+        <div class="text">
+          <p>
+            Demonstrated closed-loop integration from perception to arm motion for
+            a barista-style application. Further figures and videos will be added
+            to this page.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
