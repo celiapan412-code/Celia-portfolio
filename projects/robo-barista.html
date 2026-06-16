@@ -1,7 +1,5 @@
 <!--
-文件: projects/robo-barista.html
-模板: 系统/机器人类（Template A）
-结构: hero + summary + 文字章节 + 可选 media-row 左右图
+  projects/robo-barista.html — RoboBarista project detail
 -->
 
 <!DOCTYPE html>
@@ -14,98 +12,205 @@
 </head>
 <body>
 
-  <nav>
-    <h2><a href="../index.html" style="text-decoration:none;color:inherit;">Celia Pan</a></h2>
-    <div>
-      <a href="../index.html">Home</a>
-      <a href="../projects.html">Projects</a>
-      <a href="../Resume.pdf" target="_blank" rel="noopener">Resume</a>
-      <a href="../index.html#contact">Contact</a>
+  <nav class="site-nav site-nav--project">
+    <a class="nav-back-main" href="../projects.html">&larr; Back to Projects Category</a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">More Info ▾</button>
+          <ul class="nav-dropdown-menu" role="menu">
+            <li><a href="#" target="_blank" rel="noopener">GitHub Repository</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Project Report (PDF)</a></li>
+          </ul>
+        </div>
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">Contact ▾</button>
+          <ul class="nav-dropdown-menu contact-menu" role="menu">
+            <li>
+              <a class="contact-menu-link" href="mailto:wenjing.pan@duke.edu">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5L4 8V6l8 5 8-5v2z"/></svg>
+                <span>Email</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-menu-link" href="https://www.linkedin.com/in/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.29 2.38 4.29 5.48v6.26zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-menu-link" href="tel:+19842459065">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z"/></svg>
+                <span>Phone</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </div>
   </nav>
 
   <main class="project-page">
 
-    <a class="back-link" href="../projects.html#robotics">&larr; Back to Robotics Projects</a>
-
     <section class="project-hero">
-      <p class="project-category">Duke · Robotics · Computer Vision · HRI</p>
       <h1>RoboBarista</h1>
       <p class="subtitle">
-        Service robotics project: gesture-based visual commands with YOLO models,
-        ROS 2 integration, and Kinova Gen3 Lite manipulation for a robotic barista demo.
+        A service robotics project combining computer vision, robotic manipulation, and
+        gravimetric feedback through ROS 2 to enable gesture-controlled beverage preparation
+        on a Kinova robot arm.
       </p>
       <div class="tags">
         <span>ROS 2</span>
+        <span>Robot Manipulation</span>
         <span>YOLO</span>
-        <span>Python</span>
-        <span>Kinova Gen3 Lite</span>
+        <span>Kinova</span>
       </div>
     </section>
 
-    <!-- project-summary：三列元信息，招聘方快速扫一眼 -->
-    <section class="project-summary">
-      <div>
+    <section class="project-summary project-summary--meta">
+      <div class="summary-item summary-item--type">
         <h3>Type</h3>
-        <p>Group Project (Duke)</p>
+        <p>Group Project</p>
       </div>
-      <div>
+      <div class="summary-item summary-item--role">
         <h3>My Role</h3>
-        <p>Vision &amp; integration; gesture dataset &amp; YOLOv5 training</p>
+        <p>Computer Vision<br>ROS 2 Integration</p>
       </div>
-      <div>
+      <div class="summary-item summary-item--focus">
         <h3>Focus</h3>
-        <p>Perception, ROS 2, arm-camera grasping tests</p>
+        <p>Gesture Recognition<br>ROS 2 Communication<br>Arm-Camera Integration</p>
       </div>
     </section>
 
-    <!-- media-row：左图右文；图先用 placeholder，以后换成 <img src="images/xxx.jpg"> -->
     <section class="project-section">
       <h2>Overview</h2>
-      <div class="media-row">
-        <figure>
-          <div class="image-placeholder">System / team demo photo — to be added</div>
-        </figure>
-        <div class="text">
-          <h3>Problem</h3>
-          <p>
-            Explore intuitive human-robot interaction for a drink-serving task
-            without relying on a keyboard or touch UI.
-          </p>
-        </div>
+
+      <div class="project-subsection">
+        <h3>Background</h3>
+        <p>
+          Preparing beverages involves more than simple pick-and-place automation. Tasks such as
+          pouring liquids or granular materials require precise manipulation, controlled trajectories,
+          and intuitive human interaction.
+        </p>
+        <p>
+          RoboBarista was developed to explore how a collaborative robotic system could perform
+          beverage-serving tasks through natural hand gestures rather than traditional user interfaces.
+          The project investigated the integration of perception, communication, and robotic execution
+          within a single robotic beverage-serving system.
+        </p>
       </div>
-      <p>
-        Trained YOLOv5 models on digit and hand gesture datasets for visual command
-        recognition (with a teammate on dataset quality). Integrated vision outputs
-        with motion control using ROS 2 and tested the Kinova Gen3 arm with a camera
-        for cup grasping and task-oriented motions.
-      </p>
+
+      <div class="project-subsection">
+        <h3>System Overview &amp; Workflow</h3>
+        <p>
+          The RoboBarista system consisted of three major subsystems: perception, command processing,
+          and robot execution.
+        </p>
+        <p>
+          A camera continuously monitored a designated interaction region and provided images to a
+          YOLO-based gesture recognition pipeline. Detected gestures were transmitted through ROS 2
+          topics to a gesture control node, which selected the corresponding robot behavior.
+        </p>
+        <p>
+          Upon receiving a valid command, the Kinova Gen3 Lite robotic arm executed one of two pouring modes:
+        </p>
+        <ul>
+          <li>
+            <strong>Simple Gravimetric Pour</strong> — a closed-loop pouring routine that monitored weight
+            measurements from a load-cell-based digital scale and stopped automatically once the target mass
+            was reached.
+          </li>
+          <li>
+            <strong>Barista Circular Pour</strong> — an open-loop pouring behavior that generated a circular
+            pouring trajectory designed to mimic manual barista pouring motions.
+          </li>
+        </ul>
+        <p>
+          After task completion, the robot returned the cup to its original position and reset to a safe
+          home configuration, ready for the next command.
+        </p>
+        <figure class="project-media">
+          <div class="image-placeholder">System overview / workflow diagram — to be added</div>
+        </figure>
+      </div>
     </section>
 
     <section class="project-section">
-      <h2>System Workflow</h2>
-      <ol>
-        <li>Camera captures user hand gesture or digit command.</li>
-        <li>YOLO model classifies the command.</li>
-        <li>Vision node publishes command state over ROS 2.</li>
-        <li>Manipulation stack executes grasp / pour-related behaviors on Kinova.</li>
-      </ol>
+      <h2>My Contribution</h2>
+
+      <div class="project-subsection">
+        <h3>Computer Vision Pipeline</h3>
+        <p>
+          To enable intuitive human–robot interaction, I developed the gesture-recognition pipeline
+          used for visual command input. I trained YOLOv5 models on hand-gesture and digit datasets
+          and evaluated their performance for real-time detection applications.
+        </p>
+        <p>
+          The gesture-recognition pipeline was integrated into the perception system, allowing users
+          to issue robot commands through hand gestures rather than traditional interfaces. This provided
+          the foundation for gesture-driven interaction within the RoboBarista workflow.
+        </p>
+        <figure class="project-media">
+          <div class="image-placeholder">Vision pipeline / detection examples — to be added</div>
+        </figure>
+      </div>
+
+      <div class="project-subsection">
+        <h3>ROS 2 Integration</h3>
+        <p>
+          A major challenge was connecting the computer vision system with the robotic control stack.
+          I integrated the perception pipeline with ROS 2 communication, allowing recognized gestures to
+          be published as ROS topics and interpreted by the robot control system.
+        </p>
+        <p>
+          This communication framework enabled visual commands to trigger robotic behaviors, creating a
+          complete pipeline from perception to execution.
+        </p>
+        <figure class="project-media">
+          <div class="image-placeholder">ROS 2 node graph / integration diagram — to be added</div>
+        </figure>
+      </div>
+
+      <div class="project-subsection">
+        <h3>System Validation</h3>
+        <p>
+          To verify system functionality, I conducted arm-camera integration testing on the Kinova Gen3
+          Lite platform. This involved validating communication between perception nodes, control logic,
+          and robot execution modules.
+        </p>
+        <p>
+          Through iterative testing and debugging, I confirmed that gesture commands could reliably
+          trigger cup-grasping and task-oriented robotic motions, demonstrating end-to-end interaction
+          between the vision system and the robotic arm.
+        </p>
+      </div>
     </section>
 
     <section class="project-section">
       <h2>Results</h2>
-      <div class="media-row reverse">
-        <figure>
-          <div class="image-placeholder">Demo video still or pipeline diagram — to be added</div>
-        </figure>
-        <div class="text">
-          <p>
-            Demonstrated closed-loop integration from perception to arm motion for
-            a barista-style application. Further figures and videos will be added
-            to this page.
-          </p>
-        </div>
-      </div>
+      <p>
+        The RoboBarista project successfully demonstrated a complete gesture-driven robotic workflow,
+        connecting computer vision, ROS 2 communication, and robotic manipulation on the Kinova Gen3
+        Lite platform.
+      </p>
+      <p>
+        Users were able to trigger different pouring behaviors through visual commands, while the robot
+        executed both gravimetric and barista-style pouring routines. The project validated the feasibility
+        of using vision-based interaction as an intuitive interface for service robotics applications.
+      </p>
+      <p>
+        Beyond the final demonstration, the project provided valuable experience in integrating perception,
+        communication, and robot control into a unified robotic system operating in a real-world environment.
+      </p>
+      <p>
+        The project served as a proof-of-concept for gesture-driven service robotics and highlighted how
+        computer vision can be integrated with robotic manipulation to create more intuitive human–robot
+        interaction workflows.
+      </p>
+      <figure class="project-media">
+        <div class="video-placeholder">Demo video — to be added</div>
+      </figure>
     </section>
 
   </main>

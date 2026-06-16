@@ -13,23 +13,18 @@
 </head>
 <body>
 
-  <!-- 全站导航（子文件夹：learning/、projects/）路径带 ../ -->
-  <nav class="site-nav">
-    <h2><a href="../index.html" class="site-logo">Celia Pan</a></h2>
+  <nav class="site-nav site-nav--project">
+    <a class="nav-back-main" href="../projects.html">&larr; Back to Projects Category</a>
     <div class="nav-right">
       <div class="nav-links">
         <a href="../index.html">Home</a>
         <div class="nav-dropdown">
-          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">Experience ▾</button>
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true">More Info ▾</button>
           <ul class="nav-dropdown-menu" role="menu">
-            <li><a href="../index.html#experience">Overview on Home</a></li>
-            <li><a href="../learning/minor-program.html">Aerospace Minor</a></li>
-            <li><a href="../learning/cambridge-programme.html">Cambridge AI Programme</a></li>
-            <li><a href="../learning/meicc-training.html">MEICC Training</a></li>
+            <li><a href="#" target="_blank" rel="noopener">GitHub Repository</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Project Report (PDF)</a></li>
           </ul>
         </div>
-        <a href="../projects.html">Projects</a>
-        <a href="../Resume.pdf" target="_blank" rel="noopener">Resume</a>
         <div class="nav-dropdown">
           <button type="button" class="nav-dropdown-btn" aria-haspopup="true">Contact ▾</button>
           <ul class="nav-dropdown-menu contact-menu" role="menu">
@@ -59,33 +54,30 @@
 
   <main class="project-page">
 
-    <a class="back-link" href="../projects.html">&larr; Back to Robotics Projects</a>
-
-    <section class="project-hero">
-      <p class="project-category">BJUT · Thesis · ROS · SLAM · Vision</p>
-      <h1>Path Planning and Object Detection for Wheeled Mobile Robots</h1>
+<section class="project-hero">
+<h1>Path Planning and Object Detection for Wheeled Mobile Robots</h1>
       <p class="subtitle">
         Six-wheeled outdoor inspection platform with ROS, LiDAR SLAM, global path
         planning, and YOLO-based object detection (Jun 2024 – Jun 2025).
       </p>
       <div class="tags">
-        <span>ROS</span>
         <span>SLAM</span>
         <span>YOLO</span>
-        <span>Ubuntu</span>
+        <span>ROS</span>
+        <span>LiDAR</span>
       </div>
     </section>
 
-    <section class="project-summary">
-      <div>
+    <section class="project-summary project-summary--meta">
+      <div class="summary-item summary-item--type">
         <h3>Type</h3>
         <p>Undergraduate research / thesis</p>
       </div>
-      <div>
+      <div class="summary-item summary-item--role">
         <h3>Platform</h3>
         <p>Six-wheeled mobile robot</p>
       </div>
-      <div>
+      <div class="summary-item summary-item--focus">
         <h3>Sensors</h3>
         <p>LiDAR + industrial RGB camera</p>
       </div>
